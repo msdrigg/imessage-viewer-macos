@@ -1,0 +1,20 @@
+{
+  "name": "imessage-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Export macOS iMessage conversations to a pixel-faithful iMessage-UI HTML render, with per-date screenshots.",
+  "bin": {
+    "imsg": "src/cli.js"
+  },
+  "scripts": {
+    "imsg": "node src/cli.js",
+    "validate-decode": "node scripts/validate_decode.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "puppeteer": "^23.11.1"
+  }
+}
